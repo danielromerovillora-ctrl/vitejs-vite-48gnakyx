@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import  { useState, useEffect } from 'react';
 import { TOKEN_LIST, calcularPago, generarTicketHacienda } from './logic';
 
 function App() {
